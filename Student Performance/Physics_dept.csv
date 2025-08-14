@@ -1,0 +1,16 @@
+Name,Department,Year,Physics,Chemistry,Biology,Mathematics
+Alice Brown,Physics,100L,80,82,70,85
+Alice Brown,Physics,200L,85,88,75,90
+Alice Brown,Physics,300L,88,90,80,92
+Bob White,Physics,100L,65,60,75,68
+Bob White,Physics,200L,70,65,80,72
+Bob White,Physics,300L,72,68,82,75
+Charlie Green,Physics,100L,55,50,60,58
+Charlie Green,Physics,200L,60,55,68,62
+Charlie Green,Physics,300L,62,58,70,65
+Diana Black,Physics,100L,88,85,82,90
+Diana Black,Physics,200L,92,90,88,95
+Diana Black,Physics,300L,95,92,90,98
+Eve Blue,Physics,100L,70,68,65,75
+Eve Blue,Physics,200L,78,72,70,80
+Eve Blue,Physics,300L,80,75,72,83
